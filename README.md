@@ -17,7 +17,7 @@
 
 Senior Full Stack Engineer with experience owning software from requirements and architecture through implementation, cloud infrastructure, deployment, debugging, and iteration. Comfortable across APIs, databases, GraphQL, Terraform, Docker, Kubernetes, GCP, CI/CD, testing, and observability — and with AI-assisted workflows that still keep production quality accountable.
 
-- 🔭 Most recently: **Founding Full Stack Engineer** at <a href="https://1234homereadinghelper.org" target="_blank" rel="noopener noreferrer">1234 Home Reading Helper</a> (May 2025 – Aug 2026)
+- 🔭 Most recently: **Founding Full Stack Engineer** at <a href="https://1234homereadinghelper.org" target="_blank" rel="noopener noreferrer">1234 Home Reading Helper</a> (May 2024 – Nov 2026)
 - 🌱 Previously: Senior Full Stack at <a href="https://www.linkedin.com/company/kanarysinc/" target="_blank" rel="noopener noreferrer">Kanarys</a>, Full Stack at <a href="https://aretehealth.com" target="_blank" rel="noopener noreferrer">Arete Health</a>, Frontend at <a href="https://www.linkedin.com/company/raushapp/about" target="_blank" rel="noopener noreferrer">Raush</a> (Zurich)
 - 💬 Ask me about **TypeScript, Next.js, React, Node.js, GCP, Terraform, Kubernetes**
 - 📫 Reach me at **ittisafur@gmail.com**
