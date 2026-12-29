@@ -66,6 +66,9 @@ Senior Full Stack Engineer with experience owning software from requirements and
 <p align="left">
   <a href="https://twitter.com/ittisafur" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="twitter" height="30" width="40" /></a>
   <a href="https://www.linkedin.com/in/ittisafur/" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
+  <a href="mailto:ittisafur@gmail.com"><img align="center" src="assets/gmail.svg" alt="email" height="30" width="40" /></a>
 </p>
+
+Email: [ittisafur@gmail.com](mailto:ittisafur@gmail.com)
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ittisafur&" alt="ittisafur" /></p>
